@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T17:30:13+08:00",
-  "updated": "2026-11-29 17:30",
+  "generated_at": "2026-11-30T02:16:30+08:00",
+  "updated": "2026-11-30 02:16",
   "power_live": {
     "status": "stale",
     "sample_time": "2026-11-27T05:40:00",
@@ -65,7 +65,7 @@
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
     "fetched_at": "2026-11-27T05:50:01+08:00",
-    "error": "TimeoutError: The read operation timed out",
+    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "last_ok": "2026-11-27T05:50:00+08:00"
   },
   "power_year": {
@@ -108,7 +108,7 @@
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2026-11-29T17:31:03+08:00"
+    "fetched_at": "2026-11-30T02:17:18+08:00"
   },
   "sky": {
     "status": "ok",
@@ -153,7 +153,7 @@
       }
     ],
     "species_at": "2026-11-29T04:51:11+08:00",
-    "fetched_at": "2026-11-29T17:31:04+08:00"
+    "fetched_at": "2026-11-30T02:17:19+08:00"
   },
   "land": {
     "status": "model",
