@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T02:16:30+08:00",
-  "updated": "2026-11-30 02:16",
+  "generated_at": "2026-11-30T08:28:29+08:00",
+  "updated": "2026-11-30 08:28",
   "power_live": {
     "status": "stale",
     "sample_time": "2026-11-27T05:40:00",
@@ -108,7 +108,7 @@
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2026-11-30T02:17:18+08:00"
+    "fetched_at": "2026-11-30T08:29:31+08:00"
   },
   "sky": {
     "status": "ok",
@@ -117,43 +117,43 @@
     "window": "近 12 個月",
     "source": "農業部　臺灣生物多樣性網絡 TBN 物種觀測 API v2.6",
     "source_url": "https://www.tbn.org.tw/data/api/v26/occurrence",
-    "species_count": 218,
-    "protected_count": 50,
-    "family_count": 59,
+    "species_count": 147,
+    "protected_count": 30,
+    "family_count": 50,
     "notable": [
       {
-        "name": "黑翅鳶",
-        "records": 437,
-        "status": "y02"
-      },
-      {
         "name": "紅尾伯勞",
-        "records": 375,
+        "records": 96,
         "status": "y03"
       },
       {
-        "name": "小燕鷗",
-        "records": 333,
+        "name": "黑翅鳶",
+        "records": 83,
         "status": "y02"
       },
       {
         "name": "大杓鷸",
-        "records": 261,
+        "records": 60,
         "status": "y03"
       },
       {
-        "name": "大冠鷲",
-        "records": 193,
+        "name": "黑嘴鷗",
+        "records": 46,
         "status": "y02"
       },
       {
-        "name": "鳳頭蒼鷹",
-        "records": 192,
+        "name": "遺鷗",
+        "records": 43,
+        "status": "y01"
+      },
+      {
+        "name": "紅隼",
+        "records": 32,
         "status": "y02"
       }
     ],
-    "species_at": "2026-11-29T04:51:11+08:00",
-    "fetched_at": "2026-11-30T02:17:19+08:00"
+    "species_at": "2026-11-30T08:30:02+08:00",
+    "fetched_at": "2026-11-30T08:30:02+08:00"
   },
   "land": {
     "status": "model",
