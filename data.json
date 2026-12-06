@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T05:34:30+08:00",
-  "updated": "2026-12-06 05:34",
+  "generated_at": "2026-12-06T10:44:09+08:00",
+  "updated": "2026-12-06 10:44",
   "power_live": {
     "status": "stale",
     "sample_time": "2026-11-27T05:40:00",
@@ -65,7 +65,7 @@
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
     "fetched_at": "2026-11-27T05:50:01+08:00",
-    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "error": "TimeoutError: The read operation timed out",
     "last_ok": "2026-11-27T05:50:00+08:00"
   },
   "power_year": {
@@ -153,7 +153,7 @@
       }
     ],
     "species_at": "2026-12-06T05:39:41+08:00",
-    "fetched_at": "2026-12-06T05:39:41+08:00"
+    "fetched_at": "2026-12-06T10:44:58+08:00"
   },
   "land": {
     "status": "model",
