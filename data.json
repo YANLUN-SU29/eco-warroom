@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-09T04:53:15+08:00",
-  "updated": "2026-12-09 04:53",
+  "generated_at": "2026-12-09T13:21:55+08:00",
+  "updated": "2026-12-09 13:21",
   "power_live": {
     "status": "ok",
-    "sample_time": "2026-12-09T04:40:00",
-    "total_mw": 274.4,
+    "sample_time": "2026-12-09T13:10:00",
+    "total_mw": 3825.8,
     "farm_count": 16,
     "owned_count": null,
     "ipp_count": 16,
     "capacity_mw": 3380.0,
-    "capacity_factor": 5.3,
+    "capacity_factor": 73.6,
     "classification": "名稱比對（備援，台電分類資料無法取得）",
     "farms": [
       {
-        "name": "沃四風",
-        "mw": 82.3,
-        "cap": null,
-        "owner": null
-      },
-      {
         "name": "沃一風",
-        "mw": 48.2,
+        "mw": 575.4,
         "cap": 605.2,
         "owner": null
       },
       {
-        "name": "沃南風",
-        "mw": 44.3,
-        "cap": 337.1,
+        "name": "龍三風",
+        "mw": 494.5,
+        "cap": null,
         "owner": null
       },
       {
-        "name": "允西",
-        "mw": 31.9,
-        "cap": 320.0,
+        "name": "沃四風",
+        "mw": 395.0,
+        "cap": null,
         "owner": null
       },
       {
-        "name": "沃二風",
-        "mw": 21.8,
-        "cap": 294.8,
-        "owner": null
-      },
-      {
-        "name": "允湖",
-        "mw": 17.6,
-        "cap": 320.0,
+        "name": "芳二風",
+        "mw": 353.4,
+        "cap": 499.2,
         "owner": null
       },
       {
         "name": "海能風",
-        "mw": 12.8,
+        "mw": 347.1,
         "cap": 376.0,
         "owner": null
       },
       {
-        "name": "龍三風",
-        "mw": 9.9,
+        "name": "沃二風",
+        "mw": 280.3,
+        "cap": 294.8,
+        "owner": null
+      },
+      {
+        "name": "龍A風",
+        "mw": 256.9,
         "cap": null,
+        "owner": null
+      },
+      {
+        "name": "沃南風",
+        "mw": 244.4,
+        "cap": 337.1,
         "owner": null
       }
     ],
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-09T04:53:17+08:00"
+    "fetched_at": "2026-12-09T13:21:57+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -106,10 +106,10 @@
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2026-12-09T04:53:19+08:00"
+    "fetched_at": "2026-12-09T13:21:58+08:00"
   },
   "sky": {
-    "status": "stale",
+    "status": "ok",
     "recent_12m": 47891,
     "area": "彰化縣",
     "window": "近 12 個月",
@@ -150,10 +150,8 @@
         "status": "y02"
       }
     ],
-    "species_at": "2026-12-07T17:58:54+08:00",
-    "fetched_at": "2026-12-08T16:40:28+08:00",
-    "error": "TimeoutError: The read operation timed out",
-    "last_ok": "2026-12-08T16:39:37+08:00"
+    "species_at": "2026-12-09T13:24:22+08:00",
+    "fetched_at": "2026-12-09T13:24:22+08:00"
   },
   "land": {
     "status": "model",
@@ -165,6 +163,6 @@
     "source_url": "https://eiadoc.moenv.gov.tw/eiaweb/"
   },
   "live": true,
-  "live_count": 3,
+  "live_count": 4,
   "total_count": 4
 }
