@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T21:45:05+08:00",
-  "updated": "2026-12-17 21:45",
+  "generated_at": "2026-12-18T02:41:36+08:00",
+  "updated": "2026-12-18 02:41",
   "power_live": {
-    "status": "ok",
+    "status": "stale",
     "sample_time": "2026-12-17T21:30:00",
     "total_mw": 3250.1,
     "farm_count": 16,
@@ -64,7 +64,9 @@
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-17T21:45:06+08:00"
+    "fetched_at": "2026-12-17T21:45:06+08:00",
+    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "last_ok": "2026-12-17T21:45:05+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -109,7 +111,7 @@
     "fetched_at": "2026-12-17T21:45:11+08:00"
   },
   "sky": {
-    "status": "stale",
+    "status": "ok",
     "recent_12m": 47904,
     "area": "彰化縣",
     "window": "近 12 個月",
@@ -150,10 +152,8 @@
         "status": "珍貴稀有保育類野生動物"
       }
     ],
-    "species_at": "2026-12-17T02:30:12+08:00",
-    "fetched_at": "2026-12-17T14:35:50+08:00",
-    "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_ok": "2026-12-17T14:35:02+08:00"
+    "species_at": "2026-12-18T02:45:08+08:00",
+    "fetched_at": "2026-12-18T02:45:08+08:00"
   },
   "land": {
     "status": "model",
