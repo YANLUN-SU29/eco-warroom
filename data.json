@@ -1,72 +1,70 @@
 {
-  "generated_at": "2026-12-17T02:26:58+08:00",
-  "updated": "2026-12-17 02:26",
+  "generated_at": "2026-12-17T08:32:05+08:00",
+  "updated": "2026-12-17 08:32",
   "power_live": {
-    "status": "stale",
-    "sample_time": "2026-12-16T15:40:00",
-    "total_mw": 3529.3,
+    "status": "ok",
+    "sample_time": "2026-12-17T08:20:00",
+    "total_mw": 3713.3,
     "farm_count": 16,
     "owned_count": null,
     "ipp_count": 16,
     "capacity_mw": 3380.0,
-    "capacity_factor": 65.8,
+    "capacity_factor": 73.0,
     "classification": "名稱比對（備援，台電分類資料無法取得）",
     "farms": [
       {
         "name": "沃一風",
-        "mw": 519.1,
+        "mw": 495.3,
         "cap": 605.2,
         "owner": null
       },
       {
         "name": "龍三風",
-        "mw": 495.0,
+        "mw": 474.7,
         "cap": null,
         "owner": null
       },
       {
         "name": "沃四風",
-        "mw": 365.1,
+        "mw": 360.0,
         "cap": null,
         "owner": null
       },
       {
         "name": "芳二風",
-        "mw": 324.8,
+        "mw": 347.2,
         "cap": 499.2,
         "owner": null
       },
       {
+        "name": "海能風",
+        "mw": 316.7,
+        "cap": 376.0,
+        "owner": null
+      },
+      {
         "name": "允西",
-        "mw": 310.2,
+        "mw": 290.9,
         "cap": 320.0,
         "owner": null
       },
       {
         "name": "沃二風",
-        "mw": 280.8,
+        "mw": 277.8,
         "cap": 294.8,
         "owner": null
       },
       {
         "name": "龍A風",
-        "mw": 274.0,
+        "mw": 259.4,
         "cap": null,
-        "owner": null
-      },
-      {
-        "name": "海能風",
-        "mw": 223.9,
-        "cap": 376.0,
         "owner": null
       }
     ],
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-16T15:46:28+08:00",
-    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "last_ok": "2026-12-16T15:46:27+08:00"
+    "fetched_at": "2026-12-17T08:32:06+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -108,7 +106,7 @@
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2026-12-17T02:27:45+08:00"
+    "fetched_at": "2026-12-17T08:32:07+08:00"
   },
   "sky": {
     "status": "ok",
@@ -153,7 +151,7 @@
       }
     ],
     "species_at": "2026-12-17T02:30:12+08:00",
-    "fetched_at": "2026-12-17T02:30:12+08:00"
+    "fetched_at": "2026-12-17T08:32:09+08:00"
   },
   "land": {
     "status": "model",
@@ -165,6 +163,6 @@
     "source_url": "https://eiadoc.moenv.gov.tw/eiaweb/"
   },
   "live": true,
-  "live_count": 3,
+  "live_count": 4,
   "total_count": 4
 }
