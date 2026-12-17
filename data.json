@@ -1,72 +1,70 @@
 {
-  "generated_at": "2026-12-17T14:35:02+08:00",
-  "updated": "2026-12-17 14:35",
+  "generated_at": "2026-12-17T21:45:05+08:00",
+  "updated": "2026-12-17 21:45",
   "power_live": {
-    "status": "stale",
-    "sample_time": "2026-12-17T08:20:00",
-    "total_mw": 3713.3,
+    "status": "ok",
+    "sample_time": "2026-12-17T21:30:00",
+    "total_mw": 3250.1,
     "farm_count": 16,
     "owned_count": null,
     "ipp_count": 16,
     "capacity_mw": 3380.0,
-    "capacity_factor": 73.0,
+    "capacity_factor": 58.0,
     "classification": "名稱比對（備援，台電分類資料無法取得）",
     "farms": [
       {
         "name": "沃一風",
-        "mw": 495.3,
+        "mw": 483.6,
         "cap": 605.2,
         "owner": null
       },
       {
         "name": "龍三風",
-        "mw": 474.7,
+        "mw": 478.8,
         "cap": null,
         "owner": null
       },
       {
         "name": "沃四風",
-        "mw": 360.0,
+        "mw": 370.8,
         "cap": null,
         "owner": null
       },
       {
         "name": "芳二風",
-        "mw": 347.2,
+        "mw": 285.3,
         "cap": 499.2,
         "owner": null
       },
       {
-        "name": "海能風",
-        "mw": 316.7,
-        "cap": 376.0,
-        "owner": null
-      },
-      {
-        "name": "允西",
-        "mw": 290.9,
-        "cap": 320.0,
-        "owner": null
-      },
-      {
         "name": "沃二風",
-        "mw": 277.8,
+        "mw": 280.3,
         "cap": 294.8,
         "owner": null
       },
       {
         "name": "龍A風",
-        "mw": 259.4,
+        "mw": 264.4,
         "cap": null,
+        "owner": null
+      },
+      {
+        "name": "沃南風",
+        "mw": 203.6,
+        "cap": 337.1,
+        "owner": null
+      },
+      {
+        "name": "海能風",
+        "mw": 188.4,
+        "cap": 376.0,
         "owner": null
       }
     ],
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-17T08:32:06+08:00",
-    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "last_ok": "2026-12-17T08:32:05+08:00"
+    "fetched_at": "2026-12-17T21:45:06+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -97,7 +95,7 @@
     "unit_note": "原始單位 MWh，本站換算為億度（1 億度 = 100,000 MWh）",
     "source": "經濟部能源署　能源統計專區 OPEN API《4-01 再生能源發電量》",
     "source_url": "https://ea01.moeaea.gov.tw/a0303/02/database/api/",
-    "fetched_at": "2026-12-16T15:46:32+08:00"
+    "fetched_at": "2026-12-17T21:45:08+08:00"
   },
   "sea": {
     "status": "ok",
@@ -108,10 +106,10 @@
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2026-12-17T14:35:50+08:00"
+    "fetched_at": "2026-12-17T21:45:11+08:00"
   },
   "sky": {
-    "status": "ok",
+    "status": "stale",
     "recent_12m": 47904,
     "area": "彰化縣",
     "window": "近 12 個月",
@@ -153,7 +151,9 @@
       }
     ],
     "species_at": "2026-12-17T02:30:12+08:00",
-    "fetched_at": "2026-12-17T14:35:50+08:00"
+    "fetched_at": "2026-12-17T14:35:50+08:00",
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "last_ok": "2026-12-17T14:35:02+08:00"
   },
   "land": {
     "status": "model",
