@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T03:01:01+08:00",
-  "updated": "2026-12-19 03:01",
+  "generated_at": "2026-12-19T06:43:21+08:00",
+  "updated": "2026-12-19 06:43",
   "power_live": {
     "status": "stale",
     "sample_time": "2026-12-18T06:20:00",
@@ -108,7 +108,7 @@
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2026-12-18T22:15:47+08:00"
+    "fetched_at": "2026-12-19T06:44:08+08:00"
   },
   "sky": {
     "status": "ok",
@@ -153,7 +153,7 @@
       }
     ],
     "species_at": "2026-12-19T03:02:57+08:00",
-    "fetched_at": "2026-12-19T03:02:57+08:00"
+    "fetched_at": "2026-12-19T06:44:09+08:00"
   },
   "land": {
     "status": "model",
