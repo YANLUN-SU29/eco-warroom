@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T06:34:17+08:00",
-  "updated": "2026-12-18 06:34",
+  "generated_at": "2026-12-18T09:44:43+08:00",
+  "updated": "2026-12-18 09:44",
   "power_live": {
-    "status": "ok",
+    "status": "stale",
     "sample_time": "2026-12-18T06:20:00",
     "total_mw": 2854.0,
     "farm_count": 16,
@@ -64,7 +64,9 @@
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-18T06:34:19+08:00"
+    "fetched_at": "2026-12-18T06:34:19+08:00",
+    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "last_ok": "2026-12-18T06:34:17+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -151,7 +153,7 @@
       }
     ],
     "species_at": "2026-12-18T02:45:08+08:00",
-    "fetched_at": "2026-12-18T06:34:22+08:00"
+    "fetched_at": "2026-12-18T09:45:30+08:00"
   },
   "land": {
     "status": "model",
@@ -163,6 +165,6 @@
     "source_url": "https://eiadoc.moenv.gov.tw/eiaweb/"
   },
   "live": true,
-  "live_count": 4,
+  "live_count": 3,
   "total_count": 4
 }
