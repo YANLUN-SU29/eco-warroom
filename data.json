@@ -1,72 +1,70 @@
 {
-  "generated_at": "2026-12-19T15:02:21+08:00",
-  "updated": "2026-12-19 15:02",
+  "generated_at": "2026-12-19T21:10:49+08:00",
+  "updated": "2026-12-19 21:10",
   "power_live": {
-    "status": "stale",
-    "sample_time": "2026-12-18T06:20:00",
-    "total_mw": 2854.0,
+    "status": "ok",
+    "sample_time": "2026-12-19T21:00:00",
+    "total_mw": 3979.0,
     "farm_count": 16,
     "owned_count": null,
     "ipp_count": 16,
     "capacity_mw": 3380.0,
-    "capacity_factor": 46.9,
+    "capacity_factor": 79.8,
     "classification": "名稱比對（備援，台電分類資料無法取得）",
     "farms": [
       {
         "name": "沃一風",
-        "mw": 485.2,
+        "mw": 475.7,
         "cap": 605.2,
         "owner": null
       },
       {
         "name": "龍三風",
-        "mw": 463.4,
-        "cap": null,
-        "owner": null
-      },
-      {
-        "name": "沃四風",
-        "mw": 367.8,
-        "cap": null,
-        "owner": null
-      },
-      {
-        "name": "沃二風",
-        "mw": 278.6,
-        "cap": 294.8,
-        "owner": null
-      },
-      {
-        "name": "龍A風",
-        "mw": 270.5,
+        "mw": 465.9,
         "cap": null,
         "owner": null
       },
       {
         "name": "芳二風",
-        "mw": 255.6,
+        "mw": 387.0,
         "cap": 499.2,
         "owner": null
       },
       {
-        "name": "沃南風",
-        "mw": 201.3,
-        "cap": 337.1,
+        "name": "沃四風",
+        "mw": 359.0,
+        "cap": null,
         "owner": null
       },
       {
-        "name": "龍B風",
-        "mw": 139.3,
+        "name": "海能風",
+        "mw": 341.9,
+        "cap": 376.0,
+        "owner": null
+      },
+      {
+        "name": "沃二風",
+        "mw": 280.0,
+        "cap": 294.8,
+        "owner": null
+      },
+      {
+        "name": "龍A風",
+        "mw": 276.5,
         "cap": null,
+        "owner": null
+      },
+      {
+        "name": "允西",
+        "mw": 259.6,
+        "cap": 320.0,
         "owner": null
       }
     ],
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-18T06:34:19+08:00",
-    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "last_ok": "2026-12-18T06:34:17+08:00"
+    "fetched_at": "2026-12-19T21:10:51+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -100,7 +98,7 @@
     "fetched_at": "2026-12-18T22:15:44+08:00"
   },
   "sea": {
-    "status": "ok",
+    "status": "stale",
     "recent_12m": 111,
     "white_dolphin_12m": 66,
     "total_records": 1141,
@@ -108,7 +106,9 @@
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2026-12-19T15:03:09+08:00"
+    "fetched_at": "2026-12-19T15:03:09+08:00",
+    "error": "URLError: <urlopen error timed out>",
+    "last_ok": "2026-12-19T15:02:21+08:00"
   },
   "sky": {
     "status": "ok",
@@ -153,7 +153,7 @@
       }
     ],
     "species_at": "2026-12-19T03:02:57+08:00",
-    "fetched_at": "2026-12-19T15:03:09+08:00"
+    "fetched_at": "2026-12-19T21:11:37+08:00"
   },
   "land": {
     "status": "model",
