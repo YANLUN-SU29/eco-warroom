@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T21:10:49+08:00",
-  "updated": "2026-12-19 21:10",
+  "generated_at": "2026-12-20T01:41:40+08:00",
+  "updated": "2026-12-20 01:41",
   "power_live": {
-    "status": "ok",
+    "status": "stale",
     "sample_time": "2026-12-19T21:00:00",
     "total_mw": 3979.0,
     "farm_count": 16,
@@ -64,7 +64,9 @@
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-19T21:10:51+08:00"
+    "fetched_at": "2026-12-19T21:10:51+08:00",
+    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "last_ok": "2026-12-19T21:10:49+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -95,20 +97,18 @@
     "unit_note": "原始單位 MWh，本站換算為億度（1 億度 = 100,000 MWh）",
     "source": "經濟部能源署　能源統計專區 OPEN API《4-01 再生能源發電量》",
     "source_url": "https://ea01.moeaea.gov.tw/a0303/02/database/api/",
-    "fetched_at": "2026-12-18T22:15:44+08:00"
+    "fetched_at": "2026-12-20T01:42:27+08:00"
   },
   "sea": {
-    "status": "stale",
-    "recent_12m": 111,
-    "white_dolphin_12m": 66,
+    "status": "ok",
+    "recent_12m": 110,
+    "white_dolphin_12m": 65,
     "total_records": 1141,
     "latest": "2026-09-19",
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2026-12-19T15:03:09+08:00",
-    "error": "URLError: <urlopen error timed out>",
-    "last_ok": "2026-12-19T15:02:21+08:00"
+    "fetched_at": "2026-12-20T01:42:29+08:00"
   },
   "sky": {
     "status": "ok",
@@ -153,7 +153,7 @@
       }
     ],
     "species_at": "2026-12-19T03:02:57+08:00",
-    "fetched_at": "2026-12-19T21:11:37+08:00"
+    "fetched_at": "2026-12-20T01:42:29+08:00"
   },
   "land": {
     "status": "model",
