@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T01:41:40+08:00",
-  "updated": "2026-12-20 01:41",
+  "generated_at": "2026-12-20T04:35:51+08:00",
+  "updated": "2026-12-20 04:35",
   "power_live": {
     "status": "stale",
     "sample_time": "2026-12-19T21:00:00",
@@ -111,7 +111,7 @@
     "fetched_at": "2026-12-20T01:42:29+08:00"
   },
   "sky": {
-    "status": "ok",
+    "status": "stale",
     "recent_12m": 47904,
     "area": "彰化縣",
     "window": "近 12 個月",
@@ -153,7 +153,9 @@
       }
     ],
     "species_at": "2026-12-19T03:02:57+08:00",
-    "fetched_at": "2026-12-20T01:42:29+08:00"
+    "fetched_at": "2026-12-20T01:42:29+08:00",
+    "error": "TimeoutError: The read operation timed out",
+    "last_ok": "2026-12-20T01:41:40+08:00"
   },
   "land": {
     "status": "model",
@@ -165,6 +167,6 @@
     "source_url": "https://eiadoc.moenv.gov.tw/eiaweb/"
   },
   "live": true,
-  "live_count": 3,
+  "live_count": 2,
   "total_count": 4
 }
