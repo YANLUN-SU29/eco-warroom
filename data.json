@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T22:51:04+08:00",
-  "updated": "2026-12-20 22:51",
+  "generated_at": "2026-12-21T03:07:31+08:00",
+  "updated": "2026-12-21 03:07",
   "power_live": {
     "status": "stale",
     "sample_time": "2026-12-20T16:30:00",
@@ -97,7 +97,7 @@
     "unit_note": "原始單位 MWh，本站換算為億度（1 億度 = 100,000 MWh）",
     "source": "經濟部能源署　能源統計專區 OPEN API《4-01 再生能源發電量》",
     "source_url": "https://ea01.moeaea.gov.tw/a0303/02/database/api/",
-    "fetched_at": "2026-12-20T01:42:27+08:00"
+    "fetched_at": "2026-12-21T03:08:18+08:00"
   },
   "sea": {
     "status": "ok",
@@ -111,7 +111,7 @@
     "fetched_at": "2026-12-20T22:51:53+08:00"
   },
   "sky": {
-    "status": "stale",
+    "status": "ok",
     "recent_12m": 47904,
     "area": "彰化縣",
     "window": "近 12 個月",
@@ -153,9 +153,7 @@
       }
     ],
     "species_at": "2026-12-20T07:33:40+08:00",
-    "fetched_at": "2026-12-20T16:38:18+08:00",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable",
-    "last_ok": "2026-12-20T16:37:30+08:00"
+    "fetched_at": "2026-12-21T03:08:18+08:00"
   },
   "land": {
     "status": "model",
@@ -167,6 +165,6 @@
     "source_url": "https://eiadoc.moenv.gov.tw/eiaweb/"
   },
   "live": true,
-  "live_count": 2,
+  "live_count": 3,
   "total_count": 4
 }
