@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-22T07:40:24+08:00",
-  "updated": "2026-12-22 07:40",
+  "generated_at": "2026-12-22T12:22:34+08:00",
+  "updated": "2026-12-22 12:22",
   "power_live": {
     "status": "ok",
-    "sample_time": "2026-12-22T07:30:00",
-    "total_mw": 2781.0,
+    "sample_time": "2026-12-22T12:10:00",
+    "total_mw": 3222.1,
     "farm_count": 16,
     "owned_count": null,
     "ipp_count": 16,
     "capacity_mw": 3380.0,
-    "capacity_factor": 46.7,
+    "capacity_factor": 59.5,
     "classification": "名稱比對（備援，台電分類資料無法取得）",
     "farms": [
       {
         "name": "沃一風",
-        "mw": 476.8,
+        "mw": 465.6,
         "cap": 605.2,
         "owner": null
       },
       {
         "name": "龍三風",
-        "mw": 451.3,
+        "mw": 452.9,
         "cap": null,
         "owner": null
       },
       {
         "name": "沃四風",
-        "mw": 333.1,
+        "mw": 334.2,
         "cap": null,
         "owner": null
       },
       {
         "name": "芳二風",
-        "mw": 305.2,
+        "mw": 294.3,
         "cap": 499.2,
         "owner": null
       },
       {
         "name": "沃二風",
-        "mw": 280.6,
+        "mw": 281.7,
         "cap": 294.8,
         "owner": null
       },
       {
         "name": "龍A風",
-        "mw": 243.4,
+        "mw": 246.2,
         "cap": null,
         "owner": null
       },
       {
-        "name": "中能風",
-        "mw": 175.7,
-        "cap": 294.5,
+        "name": "允西",
+        "mw": 242.5,
+        "cap": 320.0,
         "owner": null
       },
       {
-        "name": "沃南風",
-        "mw": 141.5,
-        "cap": 337.1,
+        "name": "中能風",
+        "mw": 209.1,
+        "cap": 294.5,
         "owner": null
       }
     ],
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-22T07:40:26+08:00"
+    "fetched_at": "2026-12-22T12:22:38+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -151,7 +151,7 @@
       }
     ],
     "species_at": "2026-12-21T15:49:32+08:00",
-    "fetched_at": "2026-12-22T07:40:30+08:00"
+    "fetched_at": "2026-12-22T12:22:38+08:00"
   },
   "land": {
     "status": "model",
