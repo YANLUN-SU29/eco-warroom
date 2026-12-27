@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-27T10:00:09+08:00",
-  "updated": "2026-12-27 10:00",
+  "generated_at": "2026-12-27T16:40:27+08:00",
+  "updated": "2026-12-27 16:40",
   "power_live": {
     "status": "ok",
-    "sample_time": "2026-12-27T09:50:00",
-    "total_mw": 3899.1,
+    "sample_time": "2026-12-27T16:30:00",
+    "total_mw": 3932.6,
     "farm_count": 16,
     "owned_count": null,
     "ipp_count": 16,
     "capacity_mw": 3380.0,
-    "capacity_factor": 83.0,
+    "capacity_factor": 83.5,
     "classification": "名稱比對（備援，台電分類資料無法取得）",
     "farms": [
       {
         "name": "沃一風",
-        "mw": 474.9,
+        "mw": 491.7,
         "cap": 605.2,
         "owner": null
       },
       {
         "name": "龍三風",
-        "mw": 428.2,
+        "mw": 430.4,
         "cap": null,
         "owner": null
       },
       {
         "name": "芳二風",
-        "mw": 380.8,
+        "mw": 381.9,
         "cap": 499.2,
         "owner": null
       },
       {
+        "name": "允西",
+        "mw": 327.9,
+        "cap": 320.0,
+        "owner": null
+      },
+      {
         "name": "海能風",
-        "mw": 327.6,
+        "mw": 326.8,
         "cap": 376.0,
         "owner": null
       },
       {
-        "name": "允西",
-        "mw": 327.0,
-        "cap": 320.0,
-        "owner": null
-      },
-      {
         "name": "允湖",
-        "mw": 319.5,
+        "mw": 318.6,
         "cap": 320.0,
-        "owner": null
-      },
-      {
-        "name": "沃二風",
-        "mw": 281.4,
-        "cap": 294.8,
         "owner": null
       },
       {
         "name": "沃四風",
-        "mw": 275.2,
+        "mw": 287.3,
         "cap": null,
+        "owner": null
+      },
+      {
+        "name": "沃二風",
+        "mw": 282.5,
+        "cap": 294.8,
         "owner": null
       }
     ],
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-27T10:00:11+08:00"
+    "fetched_at": "2026-12-27T16:40:28+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -106,7 +106,7 @@
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2026-12-27T10:00:12+08:00"
+    "fetched_at": "2026-12-27T16:40:30+08:00"
   },
   "sky": {
     "status": "ok",
@@ -151,7 +151,7 @@
       }
     ],
     "species_at": "2026-12-26T15:54:55+08:00",
-    "fetched_at": "2026-12-27T10:00:13+08:00"
+    "fetched_at": "2026-12-27T16:40:51+08:00"
   },
   "land": {
     "status": "model",
