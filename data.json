@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-27T23:43:35+08:00",
-  "updated": "2026-12-27 23:43",
+  "generated_at": "2026-12-28T04:10:59+08:00",
+  "updated": "2026-12-28 04:10",
   "power_live": {
     "status": "ok",
-    "sample_time": "2026-12-27T23:30:00",
-    "total_mw": 3844.8,
+    "sample_time": "2026-12-28T04:00:00",
+    "total_mw": 3552.2,
     "farm_count": 16,
     "owned_count": null,
     "ipp_count": 16,
     "capacity_mw": 3380.0,
-    "capacity_factor": 81.0,
+    "capacity_factor": 72.5,
     "classification": "名稱比對（備援，台電分類資料無法取得）",
     "farms": [
       {
         "name": "沃一風",
-        "mw": 492.5,
+        "mw": 482.4,
         "cap": 605.2,
         "owner": null
       },
       {
         "name": "龍三風",
-        "mw": 429.5,
+        "mw": 424.3,
         "cap": null,
         "owner": null
       },
       {
         "name": "芳二風",
-        "mw": 376.0,
+        "mw": 328.2,
         "cap": 499.2,
         "owner": null
       },
       {
         "name": "海能風",
-        "mw": 317.1,
+        "mw": 306.0,
         "cap": 376.0,
         "owner": null
       },
       {
-        "name": "允西",
-        "mw": 305.5,
-        "cap": 320.0,
-        "owner": null
-      },
-      {
-        "name": "允湖",
-        "mw": 300.2,
-        "cap": 320.0,
-        "owner": null
-      },
-      {
         "name": "沃四風",
-        "mw": 287.3,
+        "mw": 285.6,
         "cap": null,
         "owner": null
       },
       {
         "name": "沃二風",
-        "mw": 273.0,
+        "mw": 268.8,
         "cap": 294.8,
+        "owner": null
+      },
+      {
+        "name": "允西",
+        "mw": 257.6,
+        "cap": 320.0,
+        "owner": null
+      },
+      {
+        "name": "龍A風",
+        "mw": 227.7,
+        "cap": null,
         "owner": null
       }
     ],
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-27T23:43:36+08:00"
+    "fetched_at": "2026-12-28T04:11:00+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -150,8 +150,8 @@
         "status": "珍貴稀有保育類野生動物"
       }
     ],
-    "species_at": "2026-12-26T15:54:55+08:00",
-    "fetched_at": "2026-12-27T23:43:42+08:00"
+    "species_at": "2026-12-28T04:13:39+08:00",
+    "fetched_at": "2026-12-28T04:13:39+08:00"
   },
   "land": {
     "status": "model",
