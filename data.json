@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T19:40:34+08:00",
-  "updated": "2026-12-31 19:40",
+  "generated_at": "2027-01-01T03:04:47+08:00",
+  "updated": "2027-01-01 03:04",
   "power_live": {
-    "status": "ok",
+    "status": "stale",
     "sample_time": "2026-12-31T19:30:00",
     "total_mw": 175.1,
     "farm_count": 16,
@@ -64,7 +64,9 @@
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-31T19:40:36+08:00"
+    "fetched_at": "2026-12-31T19:40:36+08:00",
+    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "last_ok": "2026-12-31T19:40:34+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -106,11 +108,11 @@
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2026-12-31T19:40:38+08:00"
+    "fetched_at": "2027-01-01T03:05:35+08:00"
   },
   "sky": {
     "status": "ok",
-    "recent_12m": 47904,
+    "recent_12m": 35319,
     "area": "彰化縣",
     "window": "近 12 個月",
     "source": "農業部　臺灣生物多樣性網絡 TBN 物種觀測 API v2.6",
@@ -151,7 +153,7 @@
       }
     ],
     "species_at": "2026-12-31T11:51:08+08:00",
-    "fetched_at": "2026-12-31T19:40:39+08:00"
+    "fetched_at": "2027-01-01T03:05:36+08:00"
   },
   "land": {
     "status": "model",
@@ -163,6 +165,6 @@
     "source_url": "https://eiadoc.moenv.gov.tw/eiaweb/"
   },
   "live": true,
-  "live_count": 4,
+  "live_count": 3,
   "total_count": 4
 }
