@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T07:23:03+08:00",
-  "updated": "2026-12-31 07:23",
+  "generated_at": "2026-12-31T11:48:07+08:00",
+  "updated": "2026-12-31 11:48",
   "power_live": {
-    "status": "ok",
+    "status": "stale",
     "sample_time": "2026-12-31T07:10:00",
     "total_mw": 15.3,
     "farm_count": 16,
@@ -64,7 +64,9 @@
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2026-12-31T07:23:05+08:00"
+    "fetched_at": "2026-12-31T07:23:05+08:00",
+    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "last_ok": "2026-12-31T07:23:03+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -99,14 +101,14 @@
   },
   "sea": {
     "status": "ok",
-    "recent_12m": 0,
-    "white_dolphin_12m": 0,
-    "total_records": 0,
-    "latest": null,
+    "recent_12m": 109,
+    "white_dolphin_12m": 64,
+    "total_records": 1141,
+    "latest": "2026-09-19",
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2026-12-31T01:54:53+08:00"
+    "fetched_at": "2026-12-31T11:48:54+08:00"
   },
   "sky": {
     "status": "ok",
@@ -150,8 +152,8 @@
         "status": "珍貴稀有保育類野生動物"
       }
     ],
-    "species_at": "2026-12-30T10:52:54+08:00",
-    "fetched_at": "2026-12-31T07:23:07+08:00"
+    "species_at": "2026-12-31T11:51:08+08:00",
+    "fetched_at": "2026-12-31T11:51:08+08:00"
   },
   "land": {
     "status": "model",
@@ -163,6 +165,6 @@
     "source_url": "https://eiadoc.moenv.gov.tw/eiaweb/"
   },
   "live": true,
-  "live_count": 4,
+  "live_count": 3,
   "total_count": 4
 }
