@@ -1,38 +1,38 @@
 {
-  "generated_at": "2027-01-01T08:24:47+08:00",
-  "updated": "2027-01-01 08:24",
+  "generated_at": "2027-01-01T15:28:30+08:00",
+  "updated": "2027-01-01 15:28",
   "power_live": {
     "status": "ok",
-    "sample_time": "2027-01-01T08:10:00",
-    "total_mw": 4017.2,
+    "sample_time": "2027-01-01T15:20:00",
+    "total_mw": 4117.3,
     "farm_count": 16,
     "owned_count": null,
     "ipp_count": 16,
     "capacity_mw": 3380.0,
-    "capacity_factor": 85.0,
+    "capacity_factor": 86.3,
     "classification": "名稱比對（備援，台電分類資料無法取得）",
     "farms": [
       {
         "name": "沃一風",
-        "mw": 495.9,
+        "mw": 497.0,
         "cap": 605.2,
         "owner": null
       },
       {
         "name": "龍三風",
-        "mw": 424.9,
+        "mw": 453.8,
         "cap": null,
         "owner": null
       },
       {
         "name": "芳二風",
-        "mw": 419.4,
+        "mw": 420.3,
         "cap": 499.2,
         "owner": null
       },
       {
         "name": "海能風",
-        "mw": 335.6,
+        "mw": 341.3,
         "cap": 376.0,
         "owner": null
       },
@@ -44,19 +44,19 @@
       },
       {
         "name": "允湖",
-        "mw": 319.2,
+        "mw": 326.5,
         "cap": 320.0,
         "owner": null
       },
       {
         "name": "沃四風",
-        "mw": 317.3,
+        "mw": 321.2,
         "cap": null,
         "owner": null
       },
       {
         "name": "沃二風",
-        "mw": 281.7,
+        "mw": 282.2,
         "cap": 294.8,
         "owner": null
       }
@@ -64,7 +64,7 @@
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2027-01-01T08:24:49+08:00"
+    "fetched_at": "2027-01-01T15:28:32+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -106,54 +106,52 @@
     "window": "近 12 個月",
     "source": "海洋委員會海保署　iOcean 海洋生物目擊回報",
     "source_url": "https://data.gov.tw/dataset/157621",
-    "fetched_at": "2027-01-01T03:05:35+08:00"
+    "fetched_at": "2027-01-01T15:28:34+08:00"
   },
   "sky": {
-    "status": "stale",
+    "status": "ok",
     "recent_12m": 35319,
     "area": "彰化縣",
     "window": "近 12 個月",
     "source": "農業部　臺灣生物多樣性網絡 TBN 物種觀測 API v2.6",
     "source_url": "https://www.tbn.org.tw/data/api/v26/occurrence",
-    "species_count": 215,
-    "protected_count": 51,
-    "family_count": 58,
+    "species_count": 210,
+    "protected_count": 49,
+    "family_count": 57,
     "notable": [
       {
         "name": "黑面琵鷺",
-        "records": 146,
-        "status": "瀕臨絕種保育類野生動物"
-      },
-      {
-        "name": "東方白鸛",
-        "records": 39,
+        "records": 119,
         "status": "瀕臨絕種保育類野生動物"
       },
       {
         "name": "黑翅鳶",
-        "records": 381,
+        "records": 316,
         "status": "珍貴稀有保育類野生動物"
       },
       {
-        "name": "小燕鷗",
-        "records": 310,
+        "name": "紅隼",
+        "records": 90,
         "status": "珍貴稀有保育類野生動物"
       },
       {
-        "name": "鳳頭蒼鷹",
-        "records": 189,
+        "name": "彩鷸",
+        "records": 76,
         "status": "珍貴稀有保育類野生動物"
       },
       {
-        "name": "大冠鷲",
-        "records": 182,
+        "name": "魚鷹",
+        "records": 49,
+        "status": "珍貴稀有保育類野生動物"
+      },
+      {
+        "name": "八哥",
+        "records": 15,
         "status": "珍貴稀有保育類野生動物"
       }
     ],
-    "species_at": "2026-12-31T11:51:08+08:00",
-    "fetched_at": "2027-01-01T03:05:36+08:00",
-    "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_ok": "2027-01-01T03:04:47+08:00"
+    "species_at": "2027-01-01T15:30:36+08:00",
+    "fetched_at": "2027-01-01T15:30:36+08:00"
   },
   "land": {
     "status": "model",
@@ -165,6 +163,6 @@
     "source_url": "https://eiadoc.moenv.gov.tw/eiaweb/"
   },
   "live": true,
-  "live_count": 3,
+  "live_count": 4,
   "total_count": 4
 }
