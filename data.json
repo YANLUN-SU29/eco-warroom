@@ -1,62 +1,62 @@
 {
-  "generated_at": "2027-01-02T06:06:39+08:00",
-  "updated": "2027-01-02 06:06",
+  "generated_at": "2027-01-02T10:40:20+08:00",
+  "updated": "2027-01-02 10:40",
   "power_live": {
     "status": "ok",
-    "sample_time": "2027-01-02T06:00:00",
-    "total_mw": 4091.6,
+    "sample_time": "2027-01-02T10:30:00",
+    "total_mw": 4076.2,
     "farm_count": 16,
     "owned_count": null,
     "ipp_count": 16,
     "capacity_mw": 3380.0,
-    "capacity_factor": 85.6,
+    "capacity_factor": 85.1,
     "classification": "名稱比對（備援，台電分類資料無法取得）",
     "farms": [
       {
         "name": "沃一風",
-        "mw": 506.0,
+        "mw": 497.8,
         "cap": 605.2,
         "owner": null
       },
       {
         "name": "龍三風",
-        "mw": 452.7,
+        "mw": 453.2,
         "cap": null,
         "owner": null
       },
       {
         "name": "芳二風",
-        "mw": 420.0,
+        "mw": 409.9,
         "cap": 499.2,
         "owner": null
       },
       {
         "name": "海能風",
-        "mw": 330.5,
+        "mw": 329.9,
         "cap": 376.0,
         "owner": null
       },
       {
-        "name": "允湖",
-        "mw": 327.3,
+        "name": "允西",
+        "mw": 327.0,
         "cap": 320.0,
         "owner": null
       },
       {
-        "name": "允西",
-        "mw": 326.8,
+        "name": "允湖",
+        "mw": 326.5,
         "cap": 320.0,
         "owner": null
       },
       {
         "name": "沃四風",
-        "mw": 322.4,
+        "mw": 320.8,
         "cap": null,
         "owner": null
       },
       {
         "name": "沃二風",
-        "mw": 265.7,
+        "mw": 264.9,
         "cap": 294.8,
         "owner": null
       }
@@ -64,7 +64,7 @@
     "source": "台灣電力公司　各機組發電量即時資訊（含外購電力）",
     "source_url": "https://data.gov.tw/dataset/8931",
     "live_url": "https://dr.taipower.com.tw/d006/loadGraph/loadGraph/genshx_.html",
-    "fetched_at": "2027-01-02T06:06:41+08:00"
+    "fetched_at": "2027-01-02T10:40:22+08:00"
   },
   "power_year": {
     "status": "ok",
@@ -95,7 +95,7 @@
     "unit_note": "原始單位 MWh，本站換算為億度（1 億度 = 100,000 MWh）",
     "source": "經濟部能源署　能源統計專區 OPEN API《4-01 再生能源發電量》",
     "source_url": "https://ea01.moeaea.gov.tw/a0303/02/database/api/",
-    "fetched_at": "2027-01-01T08:24:51+08:00"
+    "fetched_at": "2027-01-02T10:40:23+08:00"
   },
   "sea": {
     "status": "ok",
@@ -151,7 +151,7 @@
       }
     ],
     "species_at": "2027-01-01T15:30:36+08:00",
-    "fetched_at": "2027-01-02T06:06:45+08:00"
+    "fetched_at": "2027-01-02T10:40:24+08:00"
   },
   "land": {
     "status": "model",
